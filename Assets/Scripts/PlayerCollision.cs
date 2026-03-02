@@ -8,12 +8,15 @@ public class PlayerCollision : MonoBehaviour
 
     // Update is called once per frame
     public playerMovement movement;
+    
     void OnCollisionEnter(Collision collisionInfo)
     {
         Debug.Log(collisionInfo.collider.tag);
         if(collisionInfo.collider.tag == "obstacle")
         {
             movement.enabled = false;
+            FindAnyObjectByType<GameManager>().EndGame();
+
         }
     }
 }

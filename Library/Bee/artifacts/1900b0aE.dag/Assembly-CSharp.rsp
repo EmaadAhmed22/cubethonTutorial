@@ -384,10 +384,15 @@
 -analyzer:"C:/Program Files/Unity 2023.2.20f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.Properties.SourceGenerator.dll"
 -analyzer:"C:/Program Files/Unity 2023.2.20f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"C:/Program Files/Unity 2023.2.20f1/Editor/Data/Tools/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
-"Assets/Score.cs"
+"Assets/Credits.cs"
+"Assets/Menu.cs"
+"Assets/Scripts/EndTrigger.cs"
 "Assets/Scripts/FollowPlayer.cs"
+"Assets/Scripts/GameMangr.cs"
+"Assets/Scripts/LevelComplete.cs"
 "Assets/Scripts/PlayerCollision.cs"
 "Assets/Scripts/playerMovement.cs"
+"Assets/Scripts/Score.cs"
 -langversion:9.0
 
 /deterministic
